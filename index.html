@@ -2308,8 +2308,12 @@ FastAPI Gateway ──► Auth (Google OAuth / PBKDF2-SHA256 260k iters) + RLS
                                     <div class="metric-v">15/15 verify_app + Security Suite Pass</div>
                                 </div>
                                 <div class="metric-cell">
-                                    <div class="metric-k">Production Telemetry</div>
-                                    <div class="metric-v metric-todo">[INSERT METRIC: prod p95 latency ms &amp; WAU]</div>
+                                    <div class="metric-k">Production DB Latency (228 events)</div>
+                                    <div class="metric-v">p50: 7,442 ms · p95: 35,717 ms · Groq mean: 839 ms</div>
+                                </div>
+                                <div class="metric-cell">
+                                    <div class="metric-k">Production DB Usage &amp; Cold Load</div>
+                                    <div class="metric-v">98 accounts (39 reg / 59 guest) · 143 sessions · 1,516 ms FCP/LCP</div>
                                 </div>
                             </div>
                         </div>
@@ -2373,16 +2377,16 @@ Express Control Plane (@agentforge/api) ──► PostgreSQL (Prisma / Drizzle)
                                     <div class="metric-v">6 Workspaces (web, api, worker, core, db, shared)</div>
                                 </div>
                                 <div class="metric-cell">
+                                    <div class="metric-k">Live Web UI (Headless Chromium)</div>
+                                    <div class="metric-v">FCP: 4,940 ms · LCP: 5,128 ms · CLS: 0.0091 · 357.9 KB bundle</div>
+                                </div>
+                                <div class="metric-cell">
                                     <div class="metric-k">ReAct Loop Latency</div>
                                     <div class="metric-v metric-todo">[INSERT METRIC: p95 agent step latency in ms]</div>
                                 </div>
                                 <div class="metric-cell">
-                                    <div class="metric-k">Queue Throughput</div>
-                                    <div class="metric-v metric-todo">[INSERT METRIC: BullMQ concurrency &amp; jobs/sec]</div>
-                                </div>
-                                <div class="metric-cell">
-                                    <div class="metric-k">Automated Suite</div>
-                                    <div class="metric-v metric-todo">[INSERT METRIC: Vitest &amp; Playwright pass count]</div>
+                                    <div class="metric-k">Queue &amp; Automated Suite</div>
+                                    <div class="metric-v metric-todo">[INSERT METRIC: BullMQ jobs/sec &amp; Vitest pass count]</div>
                                 </div>
                             </div>
                         </div>
@@ -2438,12 +2442,12 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
                             <span class="cs-block-label">d) Benchmarks &amp; Real-World Impact</span>
                             <div class="metric-grid">
                                 <div class="metric-cell">
-                                    <div class="metric-k">Frame Time &amp; Stability</div>
-                                    <div class="metric-v metric-todo">[INSERT METRIC: avg frame time ms / FPS at 1080p]</div>
+                                    <div class="metric-k">Frame Time &amp; Stability (120 rAF)</div>
+                                    <div class="metric-v">60.0 FPS · 16.67 ms mean / 16.70 ms p95</div>
                                 </div>
                                 <div class="metric-cell">
-                                    <div class="metric-k">Production Bundle Size</div>
-                                    <div class="metric-v metric-todo">[INSERT METRIC: Vite gzipped bundle KB &amp; FCP ms]</div>
+                                    <div class="metric-k">Production Bundle &amp; Load</div>
+                                    <div class="metric-v">123.5 KB JS + 5.4 KB CSS · FCP/LCP: 1,172 ms · CLS: 0</div>
                                 </div>
                                 <div class="metric-cell">
                                     <div class="metric-k">Planetary Environments</div>

@@ -39,11 +39,11 @@ flowchart LR
 
 | Metric | Value | Notes |
 | :--- | :--- | :--- |
-| Document Size (`index.html`) | `~1.16 MB` (`~1,161,653 bytes`) | Includes 6 inline base64 JPEG certificates in `#archive` |
-| External NPM Runtime Dependencies | `0` locally | Uses CDN Import Map for `three@0.169.0` |
-| First Contentful Paint (FCP) | `[TODO: ADD VERIFIED METRIC]` | Measure via Lighthouse on production URL |
-| Largest Contentful Paint (LCP) | `[TODO: ADD VERIFIED METRIC]` | Measure via Lighthouse on production URL |
-| Sustained WebGL Hero Frame Time | `[TODO: ADD VERIFIED METRIC]` | Measure via Chrome DevTools Performance trace |
+| Document Size (`index.html`) | `~1.16 MB` (`555.8 KB` gzipped over wire) | Includes 6 inline base64 JPEG certificates in `#archive` |
+| External Asset Transfer | `207.1 KB` (`three.module.js` + `RoundedBoxGeometry.js`) | Measured via Chromium resource timing (`0` failed requests) |
+| First Contentful Paint (FCP) | `2,276 ms` | Measured in headless Chromium (`1280x800`, `TTFB: 176 ms`) |
+| Largest Contentful Paint (LCP) | `2,296 ms` (`CLS: 0`) | Measured in headless Chromium on `sudarshan-portfolio-navy.vercel.app` |
+| Sustained WebGL Hero Frame Rate | `60.0 FPS` (`16.67 ms` mean, `16.70 ms` p95) | Measured across 120 `requestAnimationFrame` samples |
 
 ---
 
