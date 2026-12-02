@@ -2183,9 +2183,9 @@
 
                 <!-- Verified Repository & Live Deployment Proof Tags Only -->
                 <div class="hero-proof-tags" aria-label="Verified Repositories and Live Deployments">
-                    <a href="https://github.com/sudarshandev-llm" target="_blank" rel="noopener noreferrer" class="proof-tag" title="26 Public Repositories on GitHub">
+                    <a href="https://github.com/sudarshandev-llm" target="_blank" rel="noopener noreferrer" class="proof-tag" title="27 Public Repositories on GitHub">
                         <span class="pt-icon">🐙</span>
-                        <span>GitHub: 26 Public Repos (@sudarshandev-llm)</span>
+                        <span>GitHub: 27 Public Repos (@sudarshandev-llm)</span>
                     </a>
                     <a href="https://alumni-ai-teamalum.vercel.app/" target="_blank" rel="noopener noreferrer" class="proof-tag" title="Alumni AI Production Deployment">
                         <span class="pt-icon">⚙️</span>
@@ -2198,6 +2198,10 @@
                     <a href="https://sudarshandev-llm.github.io/newton-simulation-appletheory/" target="_blank" rel="noopener noreferrer" class="proof-tag" title="Newton's Apple Live Simulation">
                         <span class="pt-icon">🍎</span>
                         <span>Newton's Apple (Matter.js + Canvas 2D)</span>
+                    </a>
+                    <a href="https://physicssimulation-sand.vercel.app" target="_blank" rel="noopener noreferrer" class="proof-tag" title="Physics Interactive Lab Live Deployment">
+                        <span class="pt-icon">⚛️</span>
+                        <span>Physics Interactive Lab (RK4 + DOPRI5 + Three.js)</span>
                     </a>
                     <a href="https://team-alum.vercel.app" target="_blank" rel="noopener noreferrer" class="proof-tag" title="Team Alum Platform & RBAC Portal">
                         <span class="pt-icon">🗄️</span>
@@ -2233,13 +2237,13 @@
     </section>
     <div class="section-divider"></div>
 
-    <!-- FEATURED ENGINEERING SYSTEMS (TOP 3 ONLY) -->
+    <!-- FEATURED ENGINEERING SYSTEMS (TOP 4) -->
     <section id="projects">
         <div class="section-inner">
             <div class="section-label">Maker Portfolio · Core Systems</div>
             <h2 class="section-title"><span class="grad">Featured Engineering Systems</span></h2>
             <p class="projects-sub">
-                Three primary systems selected for architectural depth, explicit failure-mode analysis, and measured telemetry. Secondary utilities and course/simulation certificates are indexed in the Archive below.
+                Four primary systems selected for architectural depth, explicit failure-mode analysis, and measured telemetry. Secondary utilities and course/simulation certificates are indexed in the Archive below.
             </p>
 
             <div class="case-studies-stack">
@@ -2462,6 +2466,74 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
                     </div>
                 </article>
 
+                <!-- 04: PHYSICS INTERACTIVE LAB -->
+                <article class="case-study-card reveal" style="--pc1:#38bdf8;--pc2:#34d399">
+                    <div class="cs-header">
+                        <div>
+                            <div class="cs-index">System 04 // Numerical Integration &amp; Classroom Smartboard Lab</div>
+                            <h3 class="cs-title">Physics Interactive Lab</h3>
+                            <p class="cs-subtitle">Zero-build, offline-capable physics suite with RK4 &amp; DOPRI5(4) integrators, 3D Earth orbital view, and inbuilt Smartboard Writing Board.</p>
+                        </div>
+                        <div class="cs-links">
+                            <a href="https://physicssimulation-sand.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-primary">Live Deployment ↗</a>
+                            <a href="https://github.com/sudarshandev-llm/physics-simulations" target="_blank" rel="noopener noreferrer" class="btn-ghost">Source Repo ↗</a>
+                        </div>
+                    </div>
+                    <div class="project-stack" style="margin-bottom:0;">
+                        <span class="stack-pill">Vanilla ES6 Modules</span>
+                        <span class="stack-pill">HTML5 Canvas 2D</span>
+                        <span class="stack-pill">Three.js r170</span>
+                        <span class="stack-pill">RK4 &amp; DOPRI5(4)</span>
+                        <span class="stack-pill">Service Worker</span>
+                    </div>
+
+                    <div class="cs-grid">
+                        <div class="cs-block">
+                            <span class="cs-block-label">a) The Engineering Bottleneck</span>
+                            <p>Static classroom board drawings cannot demonstrate coupled dynamics or orbital transfers, while naive Euler stepping drifts in total energy and bundler-heavy web apps fail in offline classroom environments.</p>
+                        </div>
+                        <div class="cs-block">
+                            <span class="cs-block-label">c) Hard Trade-offs &amp; Iterations</span>
+                            <ul>
+                                <li><strong>Symplectic &amp; adaptive stepping:</strong> Used fixed-step <code>RK4</code> for Mechanics (Vectors, Projectile, Incline, Atwood, 1D Collisions, Vertical Circle) and adaptive <code>DOPRI5(4)</code> for Gravitation &amp; Orbits, verified via automated browser test suites (<code>energy.test.html</code>, <code>orbits.test.html</code>).</li>
+                                <li><strong>Zero-build offline architecture:</strong> Shipped native ES6 modules with vendored Three.js <code>r170</code> and a Service Worker (<code>sw.js</code>) instead of a bundler, trading tree-shaking for instant local serving and offline classroom reliability.</li>
+                            </ul>
+                        </div>
+                        <div class="cs-block cs-block-full">
+                            <span class="cs-block-label">b) System Architecture</span>
+                            <pre class="arch-diagram">Zero-Build ES6 Modules + Service Worker (sw.js)
+  │
+  ├──► Mechanics Engine (RK4) ──► 6 Live Labs (Vectors, Projectile, Incline, Atwood, Collisions, Vertical Circle)
+  │
+  ├──► Orbital Engine (Adaptive DOPRI5(4)) ──► Kepler Laws, Hohmann Transfers, ISS/GPS/GEO/Molniya Presets
+  │      └─► Three.js r170 3D Earth (NASA day/night/normal/clouds + Fresnel atmosphere shader)
+  │
+  └──► Classroom Overlay ──► Smartboard Writing Board (Pen, Eraser, Swatches, Undo/Clear) + Projector Mode</pre>
+                        </div>
+                        <div class="cs-block cs-block-full">
+                            <span class="cs-block-label">d) Benchmarks &amp; Real-World Impact</span>
+                            <div class="metric-grid">
+                                <div class="metric-cell">
+                                    <div class="metric-k">Live Simulation Suite</div>
+                                    <div class="metric-v">7 Interactive Labs (Foundation · Core · Advanced)</div>
+                                </div>
+                                <div class="metric-cell">
+                                    <div class="metric-k">Numerical Verification</div>
+                                    <div class="metric-v">&lt; 0.01% energy conservation drift (browser test suite)</div>
+                                </div>
+                                <div class="metric-cell">
+                                    <div class="metric-k">Classroom Tooling</div>
+                                    <div class="metric-v">Inbuilt Smartboard Canvas Overlay + Projector Mode</div>
+                                </div>
+                                <div class="metric-cell">
+                                    <div class="metric-k">Build &amp; Runtime Footprint</div>
+                                    <div class="metric-v">0 bundler deps · Offline-capable Service Worker</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
             </div>
         </div>
     </section>
@@ -2487,7 +2559,7 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
                 </div>
                 <div class="skill-card reveal reveal-d3" style="--ca:#6ee7f7"><span class="skill-icon">🎮</span>
                     <div class="skill-name">Browser Simulation</div>
-                    <div class="skill-sub">Matter.js · Three.js r169 · Canvas 2D · WebGL</div>
+                    <div class="skill-sub">Matter.js · Three.js r169/r170 · Canvas 2D · WebGL</div>
                 </div>
                 <div class="skill-card reveal" style="--ca:#a78bfa"><span class="skill-icon">🧠</span>
                     <div class="skill-name">Inference Pipelines</div>
