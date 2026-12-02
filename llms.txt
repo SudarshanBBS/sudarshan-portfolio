@@ -13,7 +13,7 @@
 
 ---
 
-## Featured Engineering Systems (Top 3)
+## Featured Engineering Systems (Top 4)
 
 1. **Alumni AI** (https://alumni-ai-teamalum.vercel.app/ | https://github.com/sudarshandev-llm/alumni-ai)
    - Multi-provider LLM inference router (FastAPI, Python 3.11+) featuring 42s deadline-clamped upstream timeouts, 60s–900s in-memory circuit breakers, dual SQLite WAL / Supabase PostgreSQL persistence with Row Level Security (RLS), Sarvam Bulbul Hindi/Hinglish/English TTS voice routing, AST-validated Python snippet execution, and an SSRF-hardened `httpx` search/fetch pipeline using a Chrome User-Agent.
@@ -24,6 +24,9 @@
 
 3. **Newton's Apple** (https://sudarshandev-llm.github.io/newton-simulation-appletheory/ | https://github.com/sudarshandev-llm/newton-simulation-appletheory)
    - Real-time 2D rigid-body physics and gravitational kinematics simulator built with React 18, Matter.js (`0.20.0`), Vite 6, and direct HTML5 Canvas 2D rendering via `useRef`, comparing free-fall across Moon (1.62 m/s²), Mars (3.72 m/s²), Earth (9.81 m/s²), and Jupiter (24.79 m/s²).
+
+4. **Physics Interactive Lab** (https://physicssimulation-sand.vercel.app | https://github.com/sudarshandev-llm/physics-simulations)
+   - Zero-build, offline-capable interactive physics suite (7 live simulations across Mechanics and Gravitation & Orbits) running `RK4` and adaptive `DOPRI5(4)` integrators with an inbuilt Smartboard Writing Board, Projector Mode, and a Three.js (`r170`) 3D Earth orbital view.
 
 ---
 
