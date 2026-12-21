@@ -9,9 +9,13 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Sudarshan Sunil Hadmode — Systems Builder &amp; High School Student | Pune, India</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <!-- Samsung typography — self-hosted, matches samsung.com -->
+    <link rel="preload" href="assets/fonts/SamsungSharpSansBd.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/SamsungOne-400.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <meta name="description"
         content="Engineering portfolio of Sudarshan Sunil Hadmode — High School Student &amp; Systems Builder in Pune, India. Technical case studies on fault-tolerant AI inference (Alumni AI), multi-agent orchestration (AgentForge), and real-time browser physics (Newton's Apple).">
     <meta name="keywords"
@@ -101,8 +105,45 @@
     }
     </script>
     <style>
+        /* ===== SAMSUNGONE + SAMSUNGSHARPSANS (self-hosted) ===== */
+        @font-face {
+            font-family: 'SamsungOne';
+            src: url('assets/fonts/SamsungOne-400.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'SamsungOne';
+            src: url('assets/fonts/SamsungOne-700.woff2') format('woff2');
+            font-weight: 700;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'SamsungSharpSans';
+            src: url('assets/fonts/SamsungSharpSansBd.woff2') format('woff2');
+            font-weight: 700 900;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'SamsungSSBody';
+            src: url('assets/fonts/SamsungSSBody-Regular.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'SamsungSSBody';
+            src: url('assets/fonts/SamsungSSBody-Bold.woff2') format('woff2');
+            font-weight: 700;
+            font-style: normal;
+            font-display: swap;
+        }
+
         :root {
-            /* LUXURY RED + BEIGE HARMONIZED PALETTE */
+            /* Professional white / lime system palette */
             --bg: #050505;               /* Deep Coffee Canvas */
             --bg-secondary: #101010;     /* Warm Umber Section */
             --bg-gradient: radial-gradient(ellipse 90% 60% at 50% -10%, rgba(255, 255, 255, 0.28), transparent 70%),
@@ -125,8 +166,8 @@
             --text: #FFFFFF;               /* Warm Ivory Primary Text */
             --muted: #E6E6E6;              /* Sand Beige Secondary Text */
 
-            --fh: 'Bricolage Grotesque', 'Syne', sans-serif;
-            --fb: 'Inter', 'Samsung One', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --fh: 'SamsungSharpSans', 'SamsungOne', 'Arial Narrow', sans-serif;
+            --fb: 'SamsungOne', 'SamsungSSBody', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
         }
 
         * {
@@ -304,7 +345,7 @@
             font-size: clamp(36px, 5vw, 64px);
             font-weight: 800;
             letter-spacing: -2px;
-            line-height: 1;
+            line-height: 1.14;
             margin-bottom: 16px
         }
 
@@ -679,10 +720,15 @@
             border: 1px solid var(--glass-border);
             backdrop-filter: blur(20px);
             display: flex;
-            align-items: center;
+            align-items: flex-start;
             justify-content: center;
-            padding: 28px;
+            padding: 20px;
+            overflow-y: auto;
+            scrollbar-width: thin;
         }
+
+        .flip-back::-webkit-scrollbar { width: 4px; }
+        .flip-back::-webkit-scrollbar-thumb { background: rgba(0,0,0,.25); border-radius: 4px; }
 
         /* Certificate image */
         .cert-img {
@@ -701,9 +747,9 @@
 
         .cert-back-title {
             font-family: var(--fh);
-            font-size: 18px;
+            font-size: 16px;
             font-weight: 800;
-            margin-bottom: 12px;
+            margin-bottom: 8px;
             background: linear-gradient(135deg, var(--accent), var(--accent2));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent
@@ -713,7 +759,7 @@
             display: flex;
             gap: 6px;
             flex-wrap: wrap;
-            margin-bottom: 16px
+            margin-bottom: 10px
         }
 
         .cert-back-tag {
@@ -728,9 +774,9 @@
         .cert-back-row {
             display: flex;
             justify-content: space-between;
-            padding: 8px 0;
+            padding: 5px 0;
             border-bottom: 1px solid rgba(0,0,0, .08);
-            font-size: 13px
+            font-size: 12px
         }
 
         .cert-back-row:last-child {
@@ -1004,6 +1050,7 @@
         }
 
         .cs-block {
+            min-width: 0;
             background: rgba(0,0,0, 0.55);
             border: 1px solid rgba(255, 255, 255, 0.10);
             border-radius: 14px;
@@ -1053,6 +1100,7 @@
             border: 1px solid rgba(255, 255, 255, 0.14);
             border-radius: 10px;
             padding: 14px 16px;
+            max-width: 100%;
             overflow-x: auto;
             white-space: pre;
             margin-top: 6px;
@@ -1145,7 +1193,7 @@
 
         @media (max-width: 780px) {
             .cs-grid {
-                grid-template-columns: 1fr;
+                grid-template-columns: minmax(0, 1fr);
             }
             .case-study-card {
                 padding: 22px 18px;
@@ -1895,7 +1943,7 @@
             font-family: var(--fh);
             font-size: clamp(2.5rem, 5.2vw, 5.5rem);
             font-weight: 800;
-            line-height: 1.02;
+            line-height: 1.10;
             letter-spacing: -0.04em;
             color: #FFFFFF;
             background: linear-gradient(135deg, #ffffff 25%, #FFFFFF 75%, #FFFFFF 100%);
@@ -1914,7 +1962,7 @@
             font-family: var(--fh);
             font-size: clamp(1.8rem, 4.4vw, 4.25rem);
             font-weight: 800;
-            line-height: 1;
+            line-height: 1.10;
             letter-spacing: -0.045em;
             text-transform: uppercase;
             margin: 6px 0 18px;
@@ -2187,7 +2235,7 @@
             }
             .hero-name {
                 font-size: clamp(2.5rem, 12vw, 3.5rem) !important;
-                line-height: 0.99 !important;
+                line-height: 1.08 !important;
             }
             .hero-big-text {
                 font-size: clamp(1.8rem, 8.5vw, 3.2rem) !important;
@@ -2373,7 +2421,7 @@
         }
         /* Theme keeps its identity; sizing stays fluid and responsive */
         .hero-name {
-            line-height:1.02;
+            line-height:1.10;
             letter-spacing:-.045em;
             margin:14px 0 14px;
         }
@@ -2666,6 +2714,21 @@
         }
 
         .flip-card { cursor: pointer; }
+
+        /* Certificate backs stay fully readable on small screens */
+        @media (max-width: 680px) {
+            .flip-back {
+                padding: 16px;
+                align-items: flex-start;
+                overflow-y: auto;
+                scrollbar-width: thin;
+            }
+            .cert-back-title { font-size: 15px; margin-bottom: 8px; }
+            .cert-back-tags { margin-bottom: 10px; gap: 4px; }
+            .cert-back-tag { padding: 3px 8px; font-size: 10px; }
+            .cert-back-row { padding: 5px 0; font-size: 11px; }
+            .cert-back-key, .cert-back-val { font-size: 11px; }
+        }
 
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after {
