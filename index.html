@@ -126,7 +126,7 @@
             --muted: #E6E6E6;              /* Sand Beige Secondary Text */
 
             --fh: 'Bricolage Grotesque', 'Syne', sans-serif;
-            --fb: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --fb: 'Inter', 'Samsung One', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
         }
 
         * {
@@ -300,7 +300,7 @@
 
         .hero-cta {
             display: flex;
-            gap: 14px;
+            gap: 10px;
             justify-content: center;
             flex-wrap: wrap;
             animation: fadeInUp .45s ease both
@@ -308,13 +308,13 @@
 
         .btn-primary {
             padding: 14px 32px;
-            background: linear-gradient(135deg, #FFFFFF, #000000);
+            background: linear-gradient(135deg, #FFFFFF, #D0D0D0);
             border: 1px solid rgba(255,255,255, 0.2);
             border-radius: 99px;
             font-family: var(--fh);
             font-size: 14px;
             font-weight: 700;
-            color: #FFFFFF;
+            color: #000000;
             cursor: pointer;
             text-decoration: none;
             transition: all .3s;
@@ -1793,9 +1793,9 @@
             top: 50%;
             right: 12%;
             transform: translateY(-50%);
-            width: 580px;
-            height: 580px;
-            background: radial-gradient(circle, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.05) 45%, transparent 70%);
+            width: 460px;
+            height: 460px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.10) 0%, rgba(255, 255, 255, 0.03) 45%, transparent 70%);
             pointer-events: none;
             z-index: 0;
             filter: blur(40px);
@@ -1942,7 +1942,7 @@
         .hero-cta {
             display: flex;
             align-items: center;
-            gap: 14px;
+            gap: 10px;
             margin-bottom: 22px;
             flex-wrap: wrap;
             position: relative;
@@ -2189,6 +2189,25 @@
             .logo-3d-slab, .logo-3d-shadow { animation: none !important; }
         }
 
+    
+
+        /* ============ SOHAM PORTFOLIO CTA ============ */
+        .hero-cta .soham-link {
+            background: #FFFFFF;
+            color: #000000;
+            border-color: #FFFFFF;
+            font-weight: 700;
+            padding: 12px 20px;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+        .hero-cta .soham-link:hover {
+            background: #D0D0D0;
+            color: #000000;
+            transform: translateY(-2px);
+        }
+        .hero-cta .soham-link::after { content: ''; }
+
     </style>
 
     <!-- Three.js r169 Import Map -->
@@ -2297,22 +2316,7 @@
                 <div class="hero-cta">
                     <a href="#projects" class="btn-primary">Inspect Case Studies</a>
                     <a href="#archive" class="btn-ghost">Archive &amp; Certifications</a>
-                    <a href="https://soham-takale.github.io/soham-takale-portfolio-/" target="_blank" rel="noopener noreferrer" class="btn-ghost">Visit Soham Website ↗</a>
-                </div>
-
-                <div class="logo-3d-showcase" aria-label="Standing 3D Alumni AI logo">
-                    <div class="logo-3d-bar">
-                        <span class="l3-dot" aria-hidden="true"></span>
-                        <span>FEATURED PRODUCT</span>
-                        <span class="l3-right">3D</span>
-                    </div>
-                    <div class="logo-3d-stage">
-                        <div class="logo-3d-slab">
-                            <img src="assets/logos/logo-alumni-ai.png" alt="Alumni AI logo" class="logo-3d-img">
-                            <span class="logo-3d-caption">ALUMNI AI</span>
-                        </div>
-                        <div class="logo-3d-shadow" aria-hidden="true"></div>
-                    </div>
+                    <a href="https://soham-takale.github.io/soham-takale-portfolio-/" target="_blank" rel="noopener noreferrer" class="btn-ghost soham-link">View Soham Portfolio ↗</a>
                 </div>
 
                 <div class="hero-actions-bar">
@@ -2363,6 +2367,22 @@
                             <a href="https://github.com/sudarshandev-llm/alumni-ai" target="_blank" rel="noopener noreferrer" class="btn-ghost">Source Repo ↗</a>
                         </div>
                     </div>
+
+                    <div class="logo-3d-showcase" aria-label="Standing 3D Alumni AI logo">
+                        <div class="logo-3d-bar">
+                            <span class="l3-dot" aria-hidden="true"></span>
+                            <span>FEATURED PRODUCT / ALUMNI AI</span>
+                            <span class="l3-right">3D</span>
+                        </div>
+                        <div class="logo-3d-stage">
+                            <div class="logo-3d-slab">
+                                <img src="assets/logos/logo-alumni-ai.png" alt="Alumni AI logo" class="logo-3d-img">
+                                <span class="logo-3d-caption">ALUMNI AI</span>
+                            </div>
+                            <div class="logo-3d-shadow" aria-hidden="true"></div>
+                        </div>
+                    </div>
+
                     <div class="project-stack" style="margin-bottom:0;">
                         <span class="stack-pill">Python 3.11+</span>
                         <span class="stack-pill">FastAPI</span>
@@ -3090,7 +3110,7 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
                 <a href="mailto:sudarshan.deve@gmail.com" class="contact-link">✉️ sudarshan.deve@gmail.com</a>
                 <a href="https://linkedin.com/in/sudarshan-hadmode" class="contact-link" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
                 <a href="https://team-alum.vercel.app" class="contact-link" target="_blank" rel="noopener noreferrer">🌐 Team Alum</a>
-                <a href="https://soham-takale.github.io/soham-takale-portfolio-/" class="contact-link" target="_blank" rel="noopener noreferrer">🤝 Soham Takale's Portfolio</a>
+                <a href="https://soham-takale.github.io/soham-takale-portfolio-/" class="contact-link" target="_blank" rel="noopener noreferrer">View Soham Portfolio ↗</a>
                 <a href="https://instagram.com/sudarshan.css" class="contact-link" target="_blank" rel="noopener noreferrer">📸 @sudarshan.css</a>
             </div>
             <p class="footer-text reveal">© 2026 Sudarshan Sunil Hadmode · Pune, Maharashtra, India<br>
@@ -3690,14 +3710,14 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
             function updateMascotPosition(viewportW) {
                 if (viewportW > 1150) {
                     mascotRoot.position.set(2.1, 0.0, -0.6);
-                    mascotRoot.scale.set(0.92, 0.92, 0.92);
+                    mascotRoot.scale.set(0.84, 0.84, 0.84);
                 } else if (viewportW > 850) {
                     mascotRoot.position.set(1.5, -0.15, -0.9);
-                    mascotRoot.scale.set(0.82, 0.82, 0.82);
+                    mascotRoot.scale.set(0.76, 0.76, 0.76);
                 } else {
                     // Mobile & portrait: deeply recessed in background behind text
                     mascotRoot.position.set(0, -0.7, -2.0);
-                    mascotRoot.scale.set(0.72, 0.72, 0.72);
+                    mascotRoot.scale.set(0.66, 0.66, 0.66);
                 }
             }
 
