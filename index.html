@@ -2730,6 +2730,65 @@
             .cert-back-key, .cert-back-val { font-size: 11px; }
         }
 
+        /* Animated hamburger → close button for small screens */
+        .menu-toggle { display: none; }
+
+        @media (max-width: 980px) {
+            .menu-toggle {
+                display: inline-flex;
+                position: fixed;
+                top: 14px;
+                right: 16px;
+                z-index: 1001;
+                width: 44px;
+                height: 44px;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 7px;
+                border-radius: 99px;
+                background: var(--glass, rgba(255,255,255,.94));
+                border: 1px solid var(--glass-border, rgba(0,0,0,.16));
+                box-shadow: 0 10px 30px rgba(0,0,0,.10);
+                -webkit-tap-highlight-color: transparent;
+            }
+            .menu-toggle span {
+                display: block;
+                width: 20px;
+                height: 2px;
+                border-radius: 2px;
+                background: var(--text, #000000);
+                transition: transform .25s ease, opacity .2s ease;
+            }
+            .menu-toggle.active span:nth-child(1) { transform: translateY(4.5px) rotate(45deg); }
+            .menu-toggle.active span:nth-child(2) { transform: translateY(-4.5px) rotate(-45deg); }
+
+            nav {
+                display: none;
+                top: 68px !important;
+                left: 16px !important;
+                right: 16px !important;
+                width: auto !important;
+                max-width: none !important;
+                transform: none !important;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 2px;
+                padding: 10px !important;
+                border-radius: 16px !important;
+                overflow: visible !important;
+                white-space: normal !important;
+            }
+            nav.open { display: flex; }
+            nav a {
+                flex-shrink: 1 !important;
+                padding: 12px 14px !important;
+                font-size: 14px !important;
+                border-radius: 10px;
+                white-space: normal !important;
+            }
+        }
+
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after {
                 animation-duration: .01ms !important;
@@ -2762,6 +2821,9 @@
     <div class="orb orb-2" aria-hidden="true"></div>
     <div class="orb orb-3" aria-hidden="true"></div>
 
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+    </button>
     <nav id="nav">
         <a href="#hero" class="active">Overview</a>
         <a href="#projects">Featured Systems</a>
@@ -4706,6 +4768,34 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
 
             drawFace();
             animate();
+        })();
+
+        // Mobile menu: hamburger animates into a close (X) button
+        (() => {
+            const toggle = document.getElementById('menuToggle');
+            const menu = document.getElementById('nav');
+            if (!toggle || !menu) return;
+
+            const setMenu = (open) => {
+                toggle.classList.toggle('active', open);
+                menu.classList.toggle('open', open);
+                toggle.setAttribute('aria-expanded', String(open));
+                toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+            };
+
+            toggle.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+            menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+            document.addEventListener('click', (event) => {
+                if (!menu.classList.contains('open')) return;
+                if (menu.contains(event.target) || toggle.contains(event.target)) return;
+                setMenu(false);
+            });
+            document.addEventListener('keydown', (event) => {
+                if (event.key === 'Escape') setMenu(false);
+            });
+            window.addEventListener('resize', () => {
+                if (window.innerWidth > 980) setMenu(false);
+            });
         })();
     </script>
 
