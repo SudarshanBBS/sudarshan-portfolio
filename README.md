@@ -39,7 +39,7 @@ flowchart LR
 
 | Metric | Value | Notes |
 | :--- | :--- | :--- |
-| Document Size (`index.html`) | `~1.16 MB` (`555.8 KB` gzipped over wire) | Includes 6 inline base64 JPEG certificates in `#archive` |
+| Document Size (`index.html`) | `~200 KB` | Certificate JPEGs moved to `assets/certificates/` for independent caching |
 | External Asset Transfer | `207.1 KB` (`three.module.js` + `RoundedBoxGeometry.js`) | Measured via Chromium resource timing (`0` failed requests) |
 | First Contentful Paint (FCP) | `2,276 ms` | Measured in headless Chromium (`1280x800`, `TTFB: 176 ms`) |
 | Largest Contentful Paint (LCP) | `2,296 ms` (`CLS: 0`) | Measured in headless Chromium on `sudarshan-portfolio-navy.vercel.app` |
@@ -49,7 +49,7 @@ flowchart LR
 
 ## Known Limitations & Failure Modes
 
-1. **Large Monolithic HTML Payload (~1.16 MB)**: Six certificate images in the secondary `#archive` section are embedded as inline `data:image/jpeg;base64` strings inside `index.html`, preventing independent browser HTTP caching and increasing initial HTML download size.
+1. ~~**Large Monolithic HTML Payload (~1.16 MB)**~~ — Resolved: the six certificate JPEGs in `#archive` now live in `assets/certificates/` and load lazily, so `index.html` is ~200 KB and the images cache independently.
 2. **External CDN Dependency for WebGL**: `three@0.169.0` and `RoundedBoxGeometry` are imported from `https://cdn.jsdelivr.net/...`. In offline or strict firewall environments blocking `cdn.jsdelivr.net`, the 3D hero scene will not initialize while the static HTML/CSS and 2D `<canvas>` continue to function.
 3. **$O(N^2)$ Particle Distance Checks**: The background particle graph checks pairwise Euclidean distances across all $N$ particles each frame ($3,160$ pair checks/frame on desktop at $N=80$); while bounded for small $N$, scaling $N$ without spatial hashing would degrade CPU frame time.
 4. **No Automated Browser/Accessibility CI**: Layout and visual regressions are verified manually rather than via automated Playwright or Lighthouse CI checks in this repository.

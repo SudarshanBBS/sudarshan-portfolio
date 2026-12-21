@@ -6,7 +6,7 @@
 - **Handles**: @sudarshandev-llm, @SudarshanBBS, @sudarshan.css
 - **Positioning**: High School Student & Systems Builder in Pune, Maharashtra, India
 - **Technical Focus**: Fault-tolerant AI inference, multi-agent state orchestration, and real-time browser physics
-- **Portfolio**: https://sudarshan.dev/ (GitHub Pages: https://sudarshanbbs.github.io/sudarshan-portfolio/)
+- **Portfolio**: https://sudarshan-portfolio-navy.vercel.app/
 - **Team Collective**: Team Alum (https://team-alum.vercel.app) — Sudarshan Hadmode & Soham Takale
 - **Email**: sudarshan.deve@gmail.com
 - **LinkedIn**: https://linkedin.com/in/sudarshan-hadmode
