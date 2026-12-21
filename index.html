@@ -1543,11 +1543,11 @@
 
         .robot.speaking .mouth {
             transform: translateY(2px) scaleY(1.35);
-            filter: drop-shadow(0 4px 8px rgba(255, 255, 255, 0.12));
+            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.12));
         }
 
         .robot.talk-glow {
-            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.12);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
             transform: translateY(-4px);
         }
 
@@ -2208,6 +2208,186 @@
         }
         .hero-cta .soham-link::after { content: ''; }
 
+        /* ============ LIGHT THEME + LARGE TYPE ============ */
+        :root {
+            --bg: #FFFFFF;
+            --bg-secondary: #F3F3F3;
+            --bg-gradient: radial-gradient(ellipse 90% 60% at 50% -10%, rgba(0,0,0,.06), transparent 70%),
+                           radial-gradient(circle 600px at 85% 25%, rgba(0,0,0,.035), transparent 60%),
+                           radial-gradient(circle 700px at 15% 70%, rgba(0,0,0,.045), transparent 65%),
+                           #FFFFFF;
+            --glass: rgba(255,255,255,.94);
+            --glass-border: rgba(0,0,0,.16);
+            --glass-hover: rgba(0,0,0,.06);
+            --accent: #000000;
+            --accent-glow: rgba(0,0,0,.16);
+            --accent2: #222222;
+            --accent3: #444444;
+            --beige: #111111;
+            --beige-muted: #555555;
+            --text: #000000;
+            --muted: #333333;
+        }
+
+        html, body { background-color:#FFFFFF !important; color:#000000 !important; }
+        body { font-size:18px !important; line-height:1.65 !important; }
+        section { background:transparent !important; }
+
+        /* Dark text everywhere; buttons are re-lightened below */
+        .hero-name, .hero-role, .role-tag, .hero-desc, .hero-big-text,
+        .hero-badge, .metric-todo, .mascot-action-chip:hover,
+        .section-label, .section-title, .contact-quote,
+        .cs-index, .cs-title, .cs-subtitle, .cs-body p,
+        .skill-name, .skill-sub, .archive-card h3, .archive-card p,
+        .metric-k, .metric-v, .timeline-title, .timeline-desc,
+        .about-name, .about-text p, .contact-lead, .section-note, .info-val,
+        .robot-caption, .footer-note, .footer-text, .proof-tag,
+        .mascot-status-chip, .mascot-action-chip, .cert-tab, .cert-back-tag,
+        .cert-tag, .stack-pill, .timeline-tag, nav a {
+            color:#000000 !important;
+            -webkit-text-fill-color:#000000 !important;
+            text-shadow:none !important;
+        }
+        .hero-name, .section-title .grad, .contact-quote {
+            background-image:none !important;
+            -webkit-background-clip:initial !important;
+            background-clip:initial !important;
+        }
+        .hero-name {
+            font-size: clamp(3rem, 6.2vw, 6rem) !important;
+            line-height:1.03 !important;
+            letter-spacing:-.045em !important;
+            margin:14px 0 14px !important;
+        }
+        .hero-big-text {
+            font-family: var(--fh);
+            font-size: clamp(2.1rem, 5.2vw, 5.25rem) !important;
+            font-weight:800;
+            line-height:.98;
+            letter-spacing:-.05em;
+            text-transform:uppercase;
+            margin:6px 0 18px !important;
+        }
+        .hero-role { font-size: clamp(1.05rem, 1.6vw, 1.32rem) !important; }
+        .role-sep { color:#777777 !important; }
+        .hero-desc {
+            font-size: clamp(1.08rem, 1.7vw, 1.35rem) !important;
+            max-width:700px !important;
+            line-height:1.72 !important;
+            font-weight:500 !important;
+        }
+        .section-title { font-size: clamp(2.7rem, 5.5vw, 5rem) !important; letter-spacing:-.04em !important; }
+        .section-label { font-size:13px !important; letter-spacing:3px !important; }
+        .section-label::before { background:#000000 !important; }
+        .cs-title { font-size: clamp(1.7rem, 2.8vw, 2.4rem) !important; }
+        .cs-subtitle, .timeline-desc, .about-text p { font-size:1.05rem !important; }
+        .skill-name { font-size:1.1rem !important; }
+        .skill-sub, .archive-card p, .metric-k { font-size:.92rem !important; }
+        .archive-card h3 { font-size:1.15rem !important; }
+        .footer-text, .contact-link, nav a { font-size:15px !important; }
+        .proof-tag { font-size:.9rem !important; }
+
+        /* Surfaces */
+        nav {
+            background:rgba(255,255,255,.94) !important;
+            border-color:rgba(0,0,0,.16) !important;
+            box-shadow:0 10px 30px rgba(0,0,0,.10) !important;
+        }
+        nav a:hover { background:rgba(0,0,0,.06) !important; border-color:rgba(0,0,0,.18) !important; color:#000000 !important; }
+        nav a.active { background:rgba(0,0,0,.10) !important; border-color:rgba(0,0,0,.25) !important; color:#000000 !important; }
+
+        .hero-badge, .mascot-status-chip, .mascot-action-chip, .proof-tag,
+        .cert-tab, .cert-back-tag, .cert-tag, .stack-pill, .timeline-tag, .metric-cell {
+            background:rgba(0,0,0,.05) !important;
+            border-color:rgba(0,0,0,.16) !important;
+            box-shadow:0 4px 14px rgba(0,0,0,.06) !important;
+        }
+        .proof-tag:hover { background:rgba(0,0,0,.10) !important; }
+        .reactor-pulse-dot, .mascot-status-pulse { background:#000000 !important; box-shadow:0 0 0 4px rgba(0,0,0,.10) !important; }
+        .cursor, #cursor-ring { border-color:#000000 !important; }
+        .mascot-back-glow {
+            width:460px !important; height:460px !important;
+            background:radial-gradient(circle, rgba(0,0,0,.08) 0%, rgba(0,0,0,.02) 45%, transparent 70%) !important;
+        }
+
+        .skill-card, .case-study-card, .archive-card, .cert-page, .project-card {
+            background:rgba(255,255,255,.94) !important;
+            border-color:rgba(0,0,0,.16) !important;
+            box-shadow:0 10px 30px rgba(0,0,0,.08) !important;
+        }
+
+        /* Buttons */
+        .btn-primary {
+            background:#000000 !important;
+            color:#FFFFFF !important;
+            border-color:#000000 !important;
+            box-shadow:0 10px 28px -4px rgba(0,0,0,.28) !important;
+        }
+        .btn-primary:hover { background:#222222 !important; color:#FFFFFF !important; border-color:#222222 !important; }
+        .btn-ghost, .contact-link {
+            background:#FFFFFF !important;
+            color:#000000 !important;
+            border-color:#000000 !important;
+            box-shadow:0 4px 14px rgba(0,0,0,.08) !important;
+        }
+        .btn-ghost:hover, .contact-link:hover {
+            background:#F1F1F1 !important;
+            color:#000000 !important;
+            border-color:#000000 !important;
+            box-shadow:0 10px 30px rgba(0,0,0,.14) !important;
+        }
+        .hero-cta .soham-link {
+            background:#000000 !important;
+            color:#FFFFFF !important;
+            border-color:#000000 !important;
+        }
+        .hero-cta .soham-link:hover { background:#222222 !important; color:#FFFFFF !important; }
+        .swatch-btn.crimson { background:#111111 !important; color:#FFFFFF !important; }
+        .swatch-btn.cobalt  { background:#555555 !important; color:#FFFFFF !important; }
+        .swatch-btn.lime    { background:#999999 !important; color:#000000 !important; }
+        .swatch-btn.grape   { background:#000000 !important; color:#FFFFFF !important; }
+        .swatch-btn.active  { border-color:#000000 !important; box-shadow:0 0 0 2px rgba(0,0,0,.12) !important; }
+        .bm-dock {
+            background:rgba(255,255,255,.95) !important;
+            border-color:rgba(0,0,0,.16) !important;
+            box-shadow:0 10px 30px rgba(0,0,0,.12) !important;
+        }
+        .bm-dock-label { color:#000000 !important; }
+
+        /* Logo showcase on white */
+        .logo-3d-showcase { border-color:rgba(0,0,0,.18) !important; background:rgba(255,255,255,.9) !important; }
+        .logo-3d-bar { background:rgba(0,0,0,.05) !important; border-color:rgba(0,0,0,.14) !important; color:#333333 !important; }
+        .l3-right { color:#000000 !important; }
+        .logo-3d-stage { background:radial-gradient(ellipse at 50% 85%, rgba(0,0,0,.07) 0%, rgba(255,255,255,.9) 65%, #FFFFFF 100%) !important; }
+        .logo-3d-slab { background:#FFFFFF !important; border-color:rgba(0,0,0,.35) !important; }
+        .logo-3d-shadow { background:radial-gradient(ellipse at center, rgba(0,0,0,.18) 0%, rgba(0,0,0,0) 70%) !important; }
+        .cs-header img, .hero-proof-tags img, .archive-card img { border-color:rgba(0,0,0,.25) !important; }
+
+        /* Big Soham CTA at the end */
+        .soham-end-cta {
+            display:flex; flex-direction:column; align-items:center; gap:14px;
+            width:100% !important;
+            margin:6px 0 10px;
+        }
+        .soham-end-kicker {
+            font-family:var(--fh); font-size:14px; font-weight:800;
+            letter-spacing:.18em; text-transform:uppercase; color:#333333 !important;
+        }
+        .soham-big-btn {
+            display:inline-flex; align-items:center; justify-content:center; gap:14px;
+            padding:22px 46px; border-radius:99px;
+            background:#000000; color:#FFFFFF !important;
+            border:1px solid #000000;
+            font-family:var(--fh); font-size:clamp(18px,2.4vw,28px); font-weight:800;
+            text-decoration:none; letter-spacing:-.02em;
+            box-shadow:0 14px 34px rgba(0,0,0,.24);
+            transition:transform .25s ease, background .25s ease;
+        }
+        .soham-big-btn:hover { background:#222222; transform:translateY(-3px); }
+        @media (max-width:680px) {
+            .soham-big-btn { width:100%; padding:18px 20px; font-size:20px; }
+        }
+
     </style>
 
     <!-- Three.js r169 Import Map -->
@@ -2243,8 +2423,8 @@
     <!-- Interactive Assistant Status Widget -->
     <div id="robot" class="robot" role="button" aria-label="WebGL Scene Status Indicator" tabindex="0">
         <svg viewBox="0 0 80 80" aria-hidden="true" focusable="false">
-            <rect x="18" y="22" width="44" height="32" rx="6" fill="rgba(255,255,255,.06)" />
-            <rect x="28" y="12" width="24" height="18" rx="4" fill="rgba(255,255,255,.08)" />
+            <rect x="18" y="22" width="44" height="32" rx="6" fill="rgba(0,0,0,.06)" />
+            <rect x="28" y="12" width="24" height="18" rx="4" fill="rgba(0,0,0,.08)" />
             <circle class="eye left" cx="36" cy="24" r="3.8" />
             <circle class="eye right" cx="52" cy="24" r="3.8" />
             <rect class="mouth" x="36" y="34" width="8" height="4" rx="2" />
@@ -2276,6 +2456,8 @@
                     <span class="role-sep">·</span>
                     <span class="role-tag">Real-Time Browser Physics</span>
                 </p>
+
+                <div class="hero-big-text">Reliable AI. Real systems.</div>
 
                 <p class="hero-desc">
                     Designing and debugging resilient software systems from first principles: multi-provider LLM failover routers with circuit breakers, bounded ReAct orchestration runtimes, and deterministic 2D rigid-body simulations in the browser.
@@ -2316,7 +2498,7 @@
                 <div class="hero-cta">
                     <a href="#projects" class="btn-primary">Inspect Case Studies</a>
                     <a href="#archive" class="btn-ghost">Archive &amp; Certifications</a>
-                    <a href="https://soham-takale.github.io/soham-takale-portfolio-/" target="_blank" rel="noopener noreferrer" class="btn-ghost soham-link">View Soham Portfolio ↗</a>
+                    <a href="https://soham-takale.github.io/soham-takale-portfolio-/" target="_blank" rel="noopener noreferrer" class="btn-ghost soham-link">Visit Soham Portfolio ↗</a>
                 </div>
 
                 <div class="hero-actions-bar">
@@ -2354,10 +2536,10 @@
             <div class="case-studies-stack">
 
                 <!-- 01: ALUMNI AI -->
-                <article class="case-study-card reveal" style="--pc1:#FFFFFF;--pc2:#FFFFFF">
+                <article class="case-study-card reveal" style="--pc1:#111111;--pc2:#444444">
                     <div class="cs-header">
                         <div>
-                            <img src="assets/logos/logo-alumni-ai.png" alt="Alumni AI logo" style="width:56px;height:56px;border-radius:14px;object-fit:cover;margin-bottom:14px;border:1px solid rgba(255,255,255,.25);">
+                            <img src="assets/logos/logo-alumni-ai.png" alt="Alumni AI logo" style="width:56px;height:56px;border-radius:14px;object-fit:cover;margin-bottom:14px;border:1px solid rgba(0,0,0,.25);">
                             <div class="cs-index">System 01 // Fault-Tolerant AI Inference &amp; Voice Pipeline</div>
                             <h3 class="cs-title">Alumni AI</h3>
                             <p class="cs-subtitle">Multi-provider LLM router, dual SQLite WAL / Supabase PostgreSQL persistence, and Hindi/English voice gateway.</p>
@@ -2520,7 +2702,7 @@ Express Control Plane (@agentforge/api) ──► PostgreSQL (Prisma / Drizzle)
                 </article>
 
                 <!-- 03: NEWTON'S APPLE -->
-                <article class="case-study-card reveal" style="--pc1:#FFFFFF;--pc2:#FFFFFF">
+                <article class="case-study-card reveal" style="--pc1:#111111;--pc2:#444444">
                     <div class="cs-header">
                         <div>
                             <div class="cs-index">System 03 // Real-Time Browser Physics &amp; Kinematics</div>
@@ -2589,7 +2771,7 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
                 </article>
 
                 <!-- 04: PHYSICS INTERACTIVE LAB -->
-                <article class="case-study-card reveal" style="--pc1:#E6E6E6;--pc2:#FFFFFF">
+                <article class="case-study-card reveal" style="--pc1:#444444;--pc2:#111111">
                     <div class="cs-header">
                         <div>
                             <div class="cs-index">System 04 // Numerical Integration &amp; Classroom Smartboard Lab</div>
@@ -2667,7 +2849,7 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
             <div class="section-label">Verified Toolkit</div>
             <h2 class="section-title"><span class="grad">Core Engineering Stack</span></h2>
             <div class="skills-grid">
-                <div class="skill-card reveal" style="--ca:#FFFFFF"><span class="skill-icon">🐍</span>
+                <div class="skill-card reveal" style="--ca:#111111"><span class="skill-icon">🐍</span>
                     <div class="skill-name">Python &amp; FastAPI</div>
                     <div class="skill-sub">Async Routers · Circuit Breakers · AST Sandbox</div>
                 </div>
@@ -2675,7 +2857,7 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
                     <div class="skill-name">TypeScript &amp; Node</div>
                     <div class="skill-sub">Turborepo · Express · tRPC · BullMQ</div>
                 </div>
-                <div class="skill-card reveal reveal-d2" style="--ca:#FFFFFF"><span class="skill-icon">🗄️</span>
+                <div class="skill-card reveal reveal-d2" style="--ca:#111111"><span class="skill-icon">🗄️</span>
                     <div class="skill-name">PostgreSQL &amp; SQLite</div>
                     <div class="skill-sub">SQLite WAL · Supabase RLS · Prisma / Drizzle</div>
                 </div>
@@ -2709,7 +2891,7 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
             <div class="archive-grid">
                 <div class="archive-card reveal">
                     <div>
-                        <img src="assets/logos/logo-team-alum.png" alt="Team Alum logo" style="width:48px;height:48px;border-radius:12px;object-fit:cover;margin-bottom:12px;border:1px solid rgba(255,255,255,.25);">
+                        <img src="assets/logos/logo-team-alum.png" alt="Team Alum logo" style="width:48px;height:48px;border-radius:12px;object-fit:cover;margin-bottom:12px;border:1px solid rgba(0,0,0,.25);">
                         <div class="archive-meta">Vanilla ES6 SPA · Supabase RLS · Vercel API</div>
                         <h3>Team Alum Portal &amp; Admin v2</h3>
                         <p>Zero-bundler multi-page hub with PostgreSQL Row Level Security, allowlisted Google OAuth admin portal, and serverless proxy endpoints for bookstore license keys.</p>
@@ -2719,7 +2901,7 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
 
                 <div class="archive-card reveal reveal-d1">
                     <div>
-                        <img src="assets/logos/logo-atlera.png" alt="Atlera Timer logo" style="width:48px;height:48px;border-radius:12px;object-fit:cover;margin-bottom:12px;border:1px solid rgba(255,255,255,.25);">
+                        <img src="assets/logos/logo-atlera.png" alt="Atlera Timer logo" style="width:48px;height:48px;border-radius:12px;object-fit:cover;margin-bottom:12px;border:1px solid rgba(0,0,0,.25);">
                         <div class="archive-meta">React · Vite · Web Audio · Supabase</div>
                         <h3>Atlera Timer</h3>
                         <p>Distraction-free Pomodoro and deep-work study timer with synthesized/ambient audio tracks and session analytics.</p>
@@ -3110,9 +3292,14 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
                 <a href="mailto:sudarshan.deve@gmail.com" class="contact-link">✉️ sudarshan.deve@gmail.com</a>
                 <a href="https://linkedin.com/in/sudarshan-hadmode" class="contact-link" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
                 <a href="https://team-alum.vercel.app" class="contact-link" target="_blank" rel="noopener noreferrer">🌐 Team Alum</a>
-                <a href="https://soham-takale.github.io/soham-takale-portfolio-/" class="contact-link" target="_blank" rel="noopener noreferrer">View Soham Portfolio ↗</a>
+                <a href="https://soham-takale.github.io/soham-takale-portfolio-/" class="contact-link" target="_blank" rel="noopener noreferrer">Visit Soham Portfolio ↗</a>
                 <a href="https://instagram.com/sudarshan.css" class="contact-link" target="_blank" rel="noopener noreferrer">📸 @sudarshan.css</a>
             </div>
+            <div class="soham-end-cta reveal">
+                <span class="soham-end-kicker">Meet the founder</span>
+                <a href="https://soham-takale.github.io/soham-takale-portfolio-/" target="_blank" rel="noopener noreferrer" class="soham-big-btn">Visit Soham Portfolio ↗</a>
+            </div>
+
             <p class="footer-text reveal">© 2026 Sudarshan Sunil Hadmode · Pune, Maharashtra, India<br>
                 Built with <a href="https://team-alum.vercel.app" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:none;font-weight:600;">Team Alum</a> (Sudarshan &amp; <a href="https://soham-takale.github.io/soham-takale-portfolio-/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:none;font-weight:600;">Soham</a>)</p>
         </div>
@@ -3178,7 +3365,7 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
             for (let i = 0; i < particleCount; i++) pts.push(new P());
             (function animCanvas() {
                 ctx.clearRect(0, 0, W, H);
-                ctx.strokeStyle = 'rgba(255,255,255,.025)'; ctx.lineWidth = 1;
+                ctx.strokeStyle = 'rgba(0,0,0,.05)'; ctx.lineWidth = 1;
                 const step = isMobile ? 120 : 80;
                 for (let x = 0; x < W; x += step) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
                 for (let y = 0; y < H; y += step) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
@@ -3191,7 +3378,7 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
                             ctx.beginPath();
                             ctx.moveTo(pts[i].x, pts[i].y);
                             ctx.lineTo(pts[j].x, pts[j].y);
-                            ctx.strokeStyle = `rgba(255,255,255,${.08 * (1 - d / maxDist)})`;
+                            ctx.strokeStyle = `rgba(0,0,0,${.08 * (1 - d / maxDist)})`;
                             ctx.lineWidth = .5;
                             ctx.stroke();
                         }
@@ -3393,46 +3580,46 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
             const PRESETS = [
                 {
                     name: 'Crimson',
-                    accentHex: '#FFFFFF',
-                    accentGlow: 'rgba(255, 255, 255, 0.45)',
+                    accentHex: '#000000',
+                    accentGlow: 'rgba(0, 0, 0, 0.18)',
                     robot: {
-                        bodyColor: 0xFFFFFF, // Warm Ivory Beige
-                        accentColor: 0xFFFFFF,
-                        glowColor: 0xD0D0D0,
-                        eyeColor: '#E6E6E6'
+                        bodyColor: 0x111111, // Dark body on white canvas
+                        accentColor: 0x333333,
+                        glowColor: 0x000000,
+                        eyeColor: '#FFFFFF'
                     }
                 },
                 {
                     name: 'Cobalt',
-                    accentHex: '#E6E6E6',
-                    accentGlow: 'rgba(255,255,255, 0.4)',
+                    accentHex: '#333333',
+                    accentGlow: 'rgba(0,0,0, 0.16)',
                     robot: {
-                        bodyColor: 0xFFFFFF,
-                        accentColor: 0xE6E6E6,
-                        glowColor: 0xFFFFFF,
-                        eyeColor: '#E6E6E6'
+                        bodyColor: 0x222222,
+                        accentColor: 0x000000,
+                        glowColor: 0x111111,
+                        eyeColor: '#FFFFFF'
                     }
                 },
                 {
                     name: 'Lime',
-                    accentHex: '#E6E6E6',
-                    accentGlow: 'rgba(255,255,255, 0.4)',
+                    accentHex: '#555555',
+                    accentGlow: 'rgba(0,0,0, 0.14)',
                     robot: {
-                        bodyColor: 0xFFFFFF,
-                        accentColor: 0xE6E6E6,
-                        glowColor: 0xFFFFFF,
+                        bodyColor: 0x333333,
+                        accentColor: 0x111111,
+                        glowColor: 0x000000,
                         eyeColor: '#FFFFFF'
                     }
                 },
                 {
                     name: 'Grape',
-                    accentHex: '#FFFFFF',
-                    accentGlow: 'rgba(255,255,255, 0.4)',
+                    accentHex: '#111111',
+                    accentGlow: 'rgba(0,0,0, 0.18)',
                     robot: {
-                        bodyColor: 0xFFFFFF,
-                        accentColor: 0xE6E6E6,
-                        glowColor: 0xFFFFFF,
-                        eyeColor: '#E6E6E6'
+                        bodyColor: 0x1A1A1A,
+                        accentColor: 0x000000,
+                        glowColor: 0x111111,
+                        eyeColor: '#FFFFFF'
                     }
                 }
             ];
