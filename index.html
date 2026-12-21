@@ -2388,6 +2388,120 @@
             .soham-big-btn { width:100%; padding:18px 20px; font-size:20px; }
         }
 
+        /* ============ NEON LIME ACCENT SYSTEM ============ */
+        :root {
+            --neon: #B4FF24;
+            --neon-dark: #5F7A00;
+            --neon-tint: rgba(180, 255, 36, 0.14);
+            --neon-line: rgba(95, 122, 0, 0.30);
+            --neon-glow: rgba(180, 255, 36, 0.32);
+        }
+
+        .section-label, .cs-index, .hero-link, .soham-end-kicker,
+        .proof-tag .pt-icon, .footer-text a {
+            color: var(--neon-dark) !important;
+        }
+        .section-label::before { background: var(--neon-dark) !important; }
+        .contact-quote {
+            color: var(--neon-dark) !important;
+            -webkit-text-fill-color: var(--neon-dark) !important;
+        }
+
+        nav {
+            border-color: var(--neon-line) !important;
+            box-shadow: 0 10px 30px var(--neon-glow) !important;
+        }
+        .hero-badge, .mascot-status-chip, .mascot-action-chip, .proof-tag,
+        .cert-tab, .cert-back-tag, .cert-tag, .stack-pill, .timeline-tag, .metric-cell {
+            background: var(--neon-tint) !important;
+            border-color: var(--neon-line) !important;
+            box-shadow: 0 4px 14px rgba(95, 122, 0, 0.08) !important;
+        }
+        .skill-card, .case-study-card, .archive-card, .cert-page, .project-card {
+            border-color: var(--neon-line) !important;
+            box-shadow: 0 10px 30px rgba(95, 122, 0, 0.10) !important;
+        }
+
+        .btn-primary {
+            background: #111111 !important;
+            color: var(--neon) !important;
+            border-color: var(--neon) !important;
+            box-shadow: 0 10px 28px -4px var(--neon-glow) !important;
+        }
+        .btn-primary:hover {
+            background: var(--neon) !important;
+            color: #111111 !important;
+            border-color: var(--neon) !important;
+        }
+        .btn-ghost, .contact-link {
+            background: #FFFFFF !important;
+            color: #111111 !important;
+            border-color: var(--neon-dark) !important;
+            box-shadow: 0 4px 14px rgba(95, 122, 0, 0.10) !important;
+        }
+        .btn-ghost:hover, .contact-link:hover {
+            background: var(--neon-tint) !important;
+            color: #111111 !important;
+            border-color: var(--neon) !important;
+        }
+        .hero-cta .soham-link {
+            background: var(--neon) !important;
+            color: #111111 !important;
+            border-color: var(--neon-dark) !important;
+            box-shadow: 0 10px 28px -4px var(--neon-glow) !important;
+        }
+        .hero-cta .soham-link:hover { background: #D6FF7A !important; color: #111111 !important; }
+        .soham-big-btn {
+            background: var(--neon) !important;
+            color: #111111 !important;
+            border-color: var(--neon-dark) !important;
+            box-shadow: 0 14px 34px var(--neon-glow) !important;
+        }
+        .soham-big-btn:hover { background: #D6FF7A !important; }
+
+        .mascot-back-glow {
+            background: radial-gradient(circle, rgba(180,255,36,.20) 0%, rgba(180,255,36,.05) 45%, transparent 70%) !important;
+        }
+        .reactor-pulse-dot, .mascot-status-pulse {
+            background: var(--neon) !important;
+            box-shadow: 0 0 0 4px var(--neon-tint), 0 0 16px var(--neon) !important;
+        }
+        .mascot-status-chip.active {
+            border-color: var(--neon) !important;
+            color: var(--neon-dark) !important;
+            box-shadow: 0 0 16px var(--neon-glow) !important;
+        }
+        .cursor { background: var(--neon) !important; }
+        #cursor-ring { border-color: var(--neon-dark) !important; }
+
+        .logo-3d-stage {
+            background: radial-gradient(ellipse at 50% 85%, rgba(180,255,36,.16) 0%, rgba(255,255,255,.95) 65%, #FFFFFF 100%) !important;
+        }
+        .logo-3d-slab {
+            box-shadow:
+                1px 1px 0 #E8FFC4, 2px 2px 0 #E2FFB4, 3px 3px 0 #DCFFA4,
+                4px 4px 0 #D6FF94, 5px 5px 0 #D0FF84, 6px 6px 0 #CAFF74,
+                7px 7px 0 #C4FF64, 8px 8px 0 #BEFF54, 9px 9px 0 #B8FF44,
+                10px 10px 0 #B2FF34, 20px 26px 32px rgba(95,122,0,.25) !important;
+        }
+        .logo-3d-caption { color: var(--neon-dark) !important; }
+        .logo-3d-shadow {
+            background: radial-gradient(ellipse at center, rgba(180,255,36,.35) 0%, rgba(180,255,36,0) 70%) !important;
+        }
+
+        .swatch-btn.crimson { background: var(--neon) !important; }
+        .swatch-btn.cobalt  { background: #C6FF3D !important; }
+        .swatch-btn.lime    { background: #A3FF12 !important; }
+        .swatch-btn.grape   { background: #8CFF00 !important; }
+        .swatch-btn.active  {
+            border-color: var(--neon-dark) !important;
+            box-shadow: 0 0 0 2px var(--neon-tint) !important;
+        }
+        .bm-dock {
+            border-color: var(--neon-line) !important;
+            box-shadow: 0 10px 30px var(--neon-glow) !important;
+        }
+
     </style>
 
     <!-- Three.js r169 Import Map -->
@@ -2423,8 +2537,8 @@
     <!-- Interactive Assistant Status Widget -->
     <div id="robot" class="robot" role="button" aria-label="WebGL Scene Status Indicator" tabindex="0">
         <svg viewBox="0 0 80 80" aria-hidden="true" focusable="false">
-            <rect x="18" y="22" width="44" height="32" rx="6" fill="rgba(0,0,0,.06)" />
-            <rect x="28" y="12" width="24" height="18" rx="4" fill="rgba(0,0,0,.08)" />
+            <rect x="18" y="22" width="44" height="32" rx="6" fill="rgba(180,255,36,.18)" />
+            <rect x="28" y="12" width="24" height="18" rx="4" fill="rgba(180,255,36,.30)" />
             <circle class="eye left" cx="36" cy="24" r="3.8" />
             <circle class="eye right" cx="52" cy="24" r="3.8" />
             <rect class="mouth" x="36" y="34" width="8" height="4" rx="2" />
@@ -3365,7 +3479,7 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
             for (let i = 0; i < particleCount; i++) pts.push(new P());
             (function animCanvas() {
                 ctx.clearRect(0, 0, W, H);
-                ctx.strokeStyle = 'rgba(0,0,0,.05)'; ctx.lineWidth = 1;
+                ctx.strokeStyle = 'rgba(95,122,0,.08)'; ctx.lineWidth = 1;
                 const step = isMobile ? 120 : 80;
                 for (let x = 0; x < W; x += step) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
                 for (let y = 0; y < H; y += step) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
@@ -3378,7 +3492,7 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
                             ctx.beginPath();
                             ctx.moveTo(pts[i].x, pts[i].y);
                             ctx.lineTo(pts[j].x, pts[j].y);
-                            ctx.strokeStyle = `rgba(0,0,0,${.08 * (1 - d / maxDist)})`;
+                            ctx.strokeStyle = `rgba(95,122,0,${.10 * (1 - d / maxDist)})`;
                             ctx.lineWidth = .5;
                             ctx.stroke();
                         }
@@ -3549,10 +3663,10 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
     <!-- 4 Preset Color Swatches Dock (BrandMotion #119) -->
     <div class="bm-dock" id="presetDock" aria-label="Theme Presets">
         <span class="bm-dock-label">Theme</span>
-        <button type="button" class="swatch-btn crimson active" data-preset="0" title="Crimson + Beige Theme"></button>
-        <button type="button" class="swatch-btn cobalt" data-preset="1" title="Cobalt Theme"></button>
-        <button type="button" class="swatch-btn lime" data-preset="2" title="Lime Preset"></button>
-        <button type="button" class="swatch-btn grape" data-preset="3" title="Grape Preset"></button>
+        <button type="button" class="swatch-btn crimson active" data-preset="0" title="Neon Lime"></button>
+        <button type="button" class="swatch-btn cobalt" data-preset="1" title="Volt"></button>
+        <button type="button" class="swatch-btn lime" data-preset="2" title="Acid"></button>
+        <button type="button" class="swatch-btn grape" data-preset="3" title="Matrix"></button>
     </div>
 
 
@@ -3579,52 +3693,52 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
 
             const PRESETS = [
                 {
-                    name: 'Crimson',
-                    accentHex: '#000000',
-                    accentGlow: 'rgba(0, 0, 0, 0.18)',
+                    name: 'Neon Lime',
+                    accentHex: '#5F7A00',
+                    accentGlow: 'rgba(180, 255, 36, 0.30)',
                     robot: {
-                        bodyColor: 0x111111, // Dark body on white canvas
-                        accentColor: 0x333333,
-                        glowColor: 0x000000,
-                        eyeColor: '#FFFFFF'
+                        bodyColor: 0x111111, // Dark body, neon lime accents
+                        accentColor: 0xB4FF24,
+                        glowColor: 0xB4FF24,
+                        eyeColor: '#B4FF24'
                     }
                 },
                 {
-                    name: 'Cobalt',
-                    accentHex: '#333333',
-                    accentGlow: 'rgba(0,0,0, 0.16)',
-                    robot: {
-                        bodyColor: 0x222222,
-                        accentColor: 0x000000,
-                        glowColor: 0x111111,
-                        eyeColor: '#FFFFFF'
-                    }
-                },
-                {
-                    name: 'Lime',
-                    accentHex: '#555555',
-                    accentGlow: 'rgba(0,0,0, 0.14)',
-                    robot: {
-                        bodyColor: 0x333333,
-                        accentColor: 0x111111,
-                        glowColor: 0x000000,
-                        eyeColor: '#FFFFFF'
-                    }
-                },
-                {
-                    name: 'Grape',
-                    accentHex: '#111111',
-                    accentGlow: 'rgba(0,0,0, 0.18)',
+                    name: 'Volt',
+                    accentHex: '#4F7A00',
+                    accentGlow: 'rgba(198, 255, 61, 0.28)',
                     robot: {
                         bodyColor: 0x1A1A1A,
-                        accentColor: 0x000000,
-                        glowColor: 0x111111,
-                        eyeColor: '#FFFFFF'
+                        accentColor: 0xC6FF3D,
+                        glowColor: 0x9EF000,
+                        eyeColor: '#C6FF3D'
+                    }
+                },
+                {
+                    name: 'Acid',
+                    accentHex: '#6B8E00',
+                    accentGlow: 'rgba(163, 255, 18, 0.28)',
+                    robot: {
+                        bodyColor: 0x222222,
+                        accentColor: 0xA3FF12,
+                        glowColor: 0x7EDB00,
+                        eyeColor: '#A3FF12'
+                    }
+                },
+                {
+                    name: 'Matrix',
+                    accentHex: '#3F6B00',
+                    accentGlow: 'rgba(140, 255, 0, 0.26)',
+                    robot: {
+                        bodyColor: 0x0A0A0A,
+                        accentColor: 0x8CFF00,
+                        glowColor: 0x6FD400,
+                        eyeColor: '#8CFF00'
                     }
                 }
             ];
 
-            let activePresetIndex = 0; // Default: Crimson + Luxury Beige
+            let activePresetIndex = 0; // Default: Neon Lime
 
             // Dynamic 2D Canvas Face Screen
             const faceCanvas = document.createElement('canvas');
