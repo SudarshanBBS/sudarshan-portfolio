@@ -2397,6 +2397,41 @@
             --neon-glow: rgba(180, 255, 36, 0.32);
         }
 
+        /* Soft background ribbons — behind the WebGL robot */
+        .hero-ribbons {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .hero-ribbons svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+            animation: ribbonDrift 18s ease-in-out infinite;
+        }
+        .ribbon-soft, .ribbon-line {
+            fill: none;
+            stroke: url(#ribbonGrad);
+            stroke-linecap: round;
+        }
+        .ribbon-soft { stroke-width: 42; filter: blur(16px); opacity: .20; }
+        .ribbon-line { stroke-width: 2; opacity: .55; }
+        .r2 { opacity: .14; }
+        .r2.ribbon-line { opacity: .38; }
+        .r3 { opacity: .10; }
+        .r3.ribbon-line { opacity: .28; }
+        @keyframes ribbonDrift {
+            0%, 100% { transform: translateX(0); }
+            50%      { transform: translateX(-26px); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .hero-ribbons svg { animation: none; }
+        }
+
         .section-label, .cs-index, .hero-link, .soham-end-kicker,
         .proof-tag .pt-icon, .footer-text a {
             color: var(--neon-dark) !important;
@@ -2460,7 +2495,9 @@
         .soham-big-btn:hover { background: #D6FF7A !important; }
 
         .mascot-back-glow {
-            background: radial-gradient(circle, rgba(180,255,36,.20) 0%, rgba(180,255,36,.05) 45%, transparent 70%) !important;
+            width: 340px !important;
+            height: 340px !important;
+            background: radial-gradient(circle, rgba(180,255,36,.08) 0%, rgba(180,255,36,.02) 45%, transparent 70%) !important;
         }
         .reactor-pulse-dot, .mascot-status-pulse {
             background: var(--neon) !important;
@@ -2550,6 +2587,23 @@
     <!-- HERO -->
     <section id="hero">
         <div class="hero-mascot-back" id="heroMascotBack" aria-hidden="true">
+            <div class="hero-ribbons">
+                <svg viewBox="0 0 1440 900" preserveAspectRatio="none">
+                    <defs>
+                        <linearGradient id="ribbonGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#B4FF24" stop-opacity="0" />
+                            <stop offset="45%" stop-color="#B4FF24" stop-opacity="0.55" />
+                            <stop offset="100%" stop-color="#5F7A00" stop-opacity="0" />
+                        </linearGradient>
+                    </defs>
+                    <path class="ribbon-soft r1" d="M-120 620 C 220 430, 420 760, 760 520 S 1180 250, 1560 430" />
+                    <path class="ribbon-line r1" d="M-120 620 C 220 430, 420 760, 760 520 S 1180 250, 1560 430" />
+                    <path class="ribbon-soft r2" d="M-100 760 C 260 560, 500 860, 860 620 S 1240 360, 1560 540" />
+                    <path class="ribbon-line r2" d="M-100 760 C 260 560, 500 860, 860 620 S 1240 360, 1560 540" />
+                    <path class="ribbon-soft r3" d="M-80 500 C 260 330, 520 620, 860 400 S 1220 180, 1560 340" />
+                    <path class="ribbon-line r3" d="M-80 500 C 260 330, 520 620, 860 400 S 1220 180, 1560 340" />
+                </svg>
+            </div>
             <canvas id="mascot-canvas"></canvas>
             <div class="mascot-back-glow"></div>
         </div>
@@ -3960,11 +4014,11 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
             keyLight.position.set(4, 6, 6);
             scene.add(keyLight);
 
-            const fillLight = new THREE.DirectionalLight(0xFFFFFF, 1.9);
+            const fillLight = new THREE.DirectionalLight(0xFFFFFF, 1.5);
             fillLight.position.set(-5, -1, 3);
             scene.add(fillLight);
 
-            const rimLight = new THREE.DirectionalLight(0xffffff, 3.4);
+            const rimLight = new THREE.DirectionalLight(0xffffff, 2.6);
             rimLight.position.set(0, 5, -6);
             scene.add(rimLight);
 
@@ -3984,7 +4038,7 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
                 roughness: 0.25,
                 metalness: 0.6,
                 emissive: initialPreset.robot.glowColor,
-                emissiveIntensity: 0.45
+                emissiveIntensity: 0.28
             });
 
             const glowRingMaterial = new THREE.MeshBasicMaterial({
@@ -4010,15 +4064,15 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
             // Position mascot in the background (depth)
             function updateMascotPosition(viewportW) {
                 if (viewportW > 1150) {
-                    mascotRoot.position.set(2.1, 0.0, -0.6);
-                    mascotRoot.scale.set(0.84, 0.84, 0.84);
+                    mascotRoot.position.set(2.6, -0.1, -1.4);
+                    mascotRoot.scale.set(0.62, 0.62, 0.62);
                 } else if (viewportW > 850) {
-                    mascotRoot.position.set(1.5, -0.15, -0.9);
-                    mascotRoot.scale.set(0.76, 0.76, 0.76);
+                    mascotRoot.position.set(1.9, -0.2, -1.6);
+                    mascotRoot.scale.set(0.56, 0.56, 0.56);
                 } else {
                     // Mobile & portrait: deeply recessed in background behind text
-                    mascotRoot.position.set(0, -0.7, -2.0);
-                    mascotRoot.scale.set(0.66, 0.66, 0.66);
+                    mascotRoot.position.set(0, -0.8, -2.6);
+                    mascotRoot.scale.set(0.50, 0.50, 0.50);
                 }
             }
 
@@ -4235,7 +4289,7 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
                 accentMaterial.color.setHex(p.robot.accentColor);
                 accentMaterial.emissive.setHex(p.robot.glowColor);
                 glowRingMaterial.color.setHex(p.robot.accentColor);
-                fillLight.color.setHex(p.robot.accentColor);
+                fillLight.color.setHex(0xFFFFFF);
 
                 document.querySelectorAll('.swatch-btn').forEach((btn, i) => {
                     btn.classList.toggle('active', i === index);
@@ -4364,12 +4418,12 @@ onPhysicsUpdate() ──► DataDashboard + FormulaCards (F = mg, v = u + at, s 
                 } else if (state === 'jump') {
                     jumpProgress += dt * 1.8;
                     if (jumpProgress < 0.25) {
-                        mascotRoot.scale.set(0.95, 0.75, 0.95);
+                        mascotRoot.scale.set(0.70, 0.55, 0.70);
                     } else if (jumpProgress < 1.0) {
                         const jumpT = (jumpProgress - 0.25) / 0.75;
-                        const jumpY = Math.sin(jumpT * Math.PI) * 1.3;
-                        mascotRoot.position.y = (w > 850 ? 0.0 : -0.7) + jumpY;
-                        mascotRoot.scale.set(0.85, 1.05, 0.85);
+                        const jumpY = Math.sin(jumpT * Math.PI) * 0.5;
+                        mascotRoot.position.y = (w > 850 ? -0.1 : -0.8) + jumpY;
+                        mascotRoot.scale.set(0.64, 0.78, 0.64);
                         rightShoulder.rotation.z = -2.4;
                         leftShoulder.rotation.z = 2.4;
                     } else {
