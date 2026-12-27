@@ -32,5 +32,6 @@
 
 ## Secondary Archive
 - **Team Alum Portal & Admin v2** (https://team-alum.vercel.app): Zero-bundler ES6 SPA with Supabase RLS, Google OAuth allowlisted admin portal, and Vercel serverless endpoints.
+- **Pledgeon** (https://pledgeon.vercel.app/ | https://github.com/sudarshandev-llm/pledgeon): React 19 + TypeScript + Supabase RLS study space, syllabus tracker, Smart Hub exam planner, calendar, and streaks linked two-way with Atlera Timer.
 - **Atlera Timer** (https://atlera-timer.vercel.app/): React + Vite study timer with ambient audio.
 - **Prompt Engineering Blueprint** (https://teamalum-bookstore.vercel.app): Digital publication storefront connected to Team Alum license issuance.
