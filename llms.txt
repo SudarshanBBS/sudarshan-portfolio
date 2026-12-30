@@ -1,12 +1,12 @@
 # Sudarshan Sunil Hadmode
 
-> Engineering profile and project manifest for Sudarshan Sunil Hadmode (High School Student & Systems Builder, Pune, India).
+> Engineering profile and project manifest for Sudarshan Sunil Hadmode (Founder of Team Alum, Systems Builder, Pune, India).
 
 - **Name**: Sudarshan Sunil Hadmode (Sudarshan Hadmode)
 - **Handles**: @sudarshandev-llm, @SudarshanBBS, @sudarshan.css
-- **Positioning**: High School Student & Systems Builder in Pune, Maharashtra, India
+- **Positioning**: Founder of Team Alum, Systems Builder in Pune, Maharashtra, India
 - **Technical Focus**: Fault-tolerant AI inference, multi-agent state orchestration, and real-time browser physics
-- **Portfolio**: https://sudarshan-portfolio-navy.vercel.app/
+- **Portfolio**: https://sudarshandev-llm.github.io/sudarshan-portfolio/
 - **Team Collective**: Team Alum (https://team-alum.vercel.app) — Sudarshan Hadmode & Soham Takale
 - **Email**: sudarshan.deve@gmail.com
 - **LinkedIn**: https://linkedin.com/in/sudarshan-hadmode
@@ -19,7 +19,7 @@
    - Multi-provider LLM inference router (FastAPI, Python 3.11+) featuring 42s deadline-clamped upstream timeouts, 60s–900s in-memory circuit breakers, dual SQLite WAL / Supabase PostgreSQL persistence with Row Level Security (RLS), Sarvam Bulbul Hindi/Hinglish/English TTS voice routing, AST-validated Python snippet execution, and an SSRF-hardened `httpx` search/fetch pipeline using a Chrome User-Agent.
    - Measured benchmarks: First-load LCP reduced from 13.0s to ~0.87s (1,040 KB -> 53 KB transfer); 10-turn voice benchmark reduced from 96.8s to 60.3s (-37.7%).
 
-2. **AgentForge Prototype** (https://github.com/sudarshandev-llm/agent-forge-prototype | https://agent-forge.vercel.app/)
+2. **AgentForge Prototype** (https://github.com/sudarshandev-llm/agent-forge-prototype | (deployment ownership pending confirmation))
    - TypeScript Turborepo multi-agent orchestration prototype with Next.js 14 dashboard, Express + tRPC API control plane, BullMQ + Redis async queues, Prisma/Drizzle PostgreSQL schemas, bounded ReAct loop (`maxSteps = 10`, `p-retry`), sequential team role pipeline (`researcher -> executor -> reviewer -> leader`), and in-memory cosine-similarity `VectorMemory`.
 
 3. **Newton's Apple** (https://sudarshandev-llm.github.io/newton-simulation-appletheory/ | https://github.com/sudarshandev-llm/newton-simulation-appletheory)
@@ -32,5 +32,6 @@
 
 ## Secondary Archive
 - **Team Alum Portal & Admin v2** (https://team-alum.vercel.app): Zero-bundler ES6 SPA with Supabase RLS, Google OAuth allowlisted admin portal, and Vercel serverless endpoints.
+- **Pledgeon** (https://pledgeon.vercel.app/ | https://github.com/sudarshandev-llm/pledgeon): React 19 + TypeScript + Supabase RLS study space, syllabus tracker, Smart Hub exam planner, calendar, and streaks linked two-way with Atlera Timer.
 - **Atlera Timer** (https://atlera-timer.vercel.app/): React + Vite study timer with ambient audio.
 - **Prompt Engineering Blueprint** (https://teamalum-bookstore.vercel.app): Digital publication storefront connected to Team Alum license issuance.
