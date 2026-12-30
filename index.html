@@ -10,12 +10,9 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Sudarshan Sunil Hadmode — Founder of Team Alum, Full-Stack and AI Developer | Pune, India</title>
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-    <!-- Samsung typography — self-hosted, matches samsung.com -->
-    <link rel="preload" href="assets/fonts/SamsungSharpSansBd.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="assets/fonts/SamsungOne-400.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <meta name="description"
         content="Engineering portfolio of Sudarshan Sunil Hadmode — Founder of Team Alum, Full-Stack and AI Developer in Pune, India. Technical case studies on fault-tolerant AI inference (Alumni AI), multi-agent orchestration (AgentForge), and real-time browser physics (Newton's Apple).">
     <meta name="keywords"
@@ -131,42 +128,7 @@
     }
     </script>
     <style>
-        /* ===== SAMSUNGONE + SAMSUNGSHARPSANS (self-hosted) ===== */
-        @font-face {
-            font-family: 'SamsungOne';
-            src: url('assets/fonts/SamsungOne-400.woff2') format('woff2');
-            font-weight: 400;
-            font-style: normal;
-            font-display: swap;
-        }
-        @font-face {
-            font-family: 'SamsungOne';
-            src: url('assets/fonts/SamsungOne-700.woff2') format('woff2');
-            font-weight: 700;
-            font-style: normal;
-            font-display: swap;
-        }
-        @font-face {
-            font-family: 'SamsungSharpSans';
-            src: url('assets/fonts/SamsungSharpSansBd.woff2') format('woff2');
-            font-weight: 700 900;
-            font-style: normal;
-            font-display: swap;
-        }
-        @font-face {
-            font-family: 'SamsungSSBody';
-            src: url('assets/fonts/SamsungSSBody-Regular.woff2') format('woff2');
-            font-weight: 400;
-            font-style: normal;
-            font-display: swap;
-        }
-        @font-face {
-            font-family: 'SamsungSSBody';
-            src: url('assets/fonts/SamsungSSBody-Bold.woff2') format('woff2');
-            font-weight: 700;
-            font-style: normal;
-            font-display: swap;
-        }
+        /* ===== SIL OFL TYPOGRAPHY (Plus Jakarta Sans + Inter via Google Fonts) ===== */
 
         :root {
             /* Professional white / lime system palette */
@@ -192,8 +154,8 @@
             --text: #FFFFFF;               /* Warm Ivory Primary Text */
             --muted: #E6E6E6;              /* Sand Beige Secondary Text */
 
-            --fh: 'SamsungSharpSans', 'SamsungOne', 'Arial Narrow', sans-serif;
-            --fb: 'SamsungOne', 'SamsungSSBody', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --fh: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --fb: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
         }
 
         * {
@@ -2305,11 +2267,11 @@
 
     
 
-        /* ============ SAMSUNG-STYLE DESCRIPTION TYPE ============ */
+        /* ============ DESCRIPTION TYPE ============ */
         .hero-desc, .projects-sub, .cs-subtitle, .cs-body p, .archive-card p,
         .timeline-desc, .about-text p, .contact-lead, .section-note, .info-val,
         .robot-caption, .footer-note {
-            font-family: 'Inter', 'Samsung One', 'Helvetica Neue', Arial, sans-serif !important;
+            font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif !important;
             -webkit-font-smoothing: antialiased;
             letter-spacing: -0.006em;
         }
